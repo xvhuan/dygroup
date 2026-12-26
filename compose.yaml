@@ -1,0 +1,16 @@
+services:
+  api:
+    build: .
+    environment:
+      API_KEY: ${API_KEY:?Set API_KEY}
+      GROUP_ID: ${GROUP_ID:-}
+      TIMEOUT: ${TIMEOUT:-60}
+      QUEUE_SIZE: ${QUEUE_SIZE:-4}
+    ports:
+      - "127.0.0.1:${PORT:-6767}:6767"
+    volumes:
+      - session:/srv/.state
+    logging:
+      driver: none
+volumes:
+  session:

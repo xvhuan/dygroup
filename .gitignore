@@ -1,0 +1,14 @@
+.venv/
+.vendor/
+.env
+.env.*
+!.env.example
+.github-account
+*.log
+*.cast
+.renewed
+*.pem
+*.key
+.state/
+__pycache__/
+.pytest_cache/

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 344" width="960" height="344" role="img" aria-labelledby="title">
+  <title id="title">终端聊天示意：给月亮写一句下班提醒</title>
+  <defs>
+    <linearGradient id="accent">
+      <stop stop-color="#37e4df"/>
+      <stop offset=".53" stop-color="#a6acf9"/>
+      <stop offset="1" stop-color="#ff5279"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="344" rx="18" fill="#10131c"/>
+  <path d="M0 18Q0 0 18 0H942Q960 0 960 18V57H0Z" fill="#1b2030"/>
+  <circle cx="30" cy="29" r="6" fill="#ff6584"/>
+  <circle cx="51" cy="29" r="6" fill="#ffd479"/>
+  <circle cx="72" cy="29" r="6" fill="#47d9bc"/>
+  <g font-family="ui-monospace,Consolas,'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',monospace" fill="#e4e8f1" font-size="22">
+    <text x="480" y="36" text-anchor="middle" font-size="18" font-weight="bold">抖音群聊小助手反代</text>
+    <text x="32" y="106" fill="#37e4df" font-weight="bold">我</text>
+    <text x="82" y="106">给月亮写一句下班提醒。</text>
+    <text x="32" y="160" fill="#ff5279" font-weight="bold">小助手</text>
+    <text x="32" y="199">月亮，收工啦。今天的第一缕阳光已经来接班了。</text>
+    <rect x="0" y="239" width="960" height="2" fill="url(#accent)"/>
+    <rect x="0" y="241" width="960" height="56" fill="#20283a"/>
+    <text x="32" y="276" fill="#37e4df" font-weight="bold">我：</text>
+    <rect x="84" y="255" width="3" height="26" fill="#37e4df"/>
+    <text x="32" y="327" font-size="16" fill="#a3aec7">Enter 发送　　PgUp/PgDn 翻页　　Ctrl+C 退出</text>
+    <text x="928" y="327" font-size="14" text-anchor="end" fill="#a3aec7">DYGROUP / TUI</text>
+  </g>
+</svg>
